@@ -23,7 +23,7 @@
     "verify:contracts": "node scripts/verify-live-contracts.mjs"
   },
   "dependencies": {
-    "@fontsource-variable/instrument-sans": "5.3.0",
+    "@fontsource-variable/instrument-sans": "5.3.1",
     "@fontsource/ibm-plex-mono": "5.3.0",
     "@starknet-io/get-starknet-discovery": "6.0.6",
     "@starknet-io/get-starknet-wallet-standard": "6.0.6",
